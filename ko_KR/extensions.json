@@ -1,0 +1,134 @@
+{
+  "extensions": [
+    {
+      "name": "2cpu",
+      "description": "2cpu parser",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/2cpu.js",
+      "api": 0,
+      "domain": "www.2cpu.co.kr",
+      "icon": "https://www.2cpu.co.kr/img/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "arca",
+      "description": "Unofficial arca.live extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/arca.js",
+      "api": 0,
+      "domain": "arca.live",
+      "icon": "https://arca.live/static/favicon-192.png",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "clien",
+      "description": "Unofficial Clien extension",
+      "version": 0.5,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/clien.js",
+      "api": 0,
+      "domain": "m.clien.net",
+      "icon": "https://m.clien.net/service/image/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "damoang",
+      "description": "Unofficial damoang.net extension",
+      "version": 0.7,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/damoang.js",
+      "api": 0,
+      "domain": "damoang.net",
+      "icon": "https://damoang.net/favicon-96x96.png",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "dcinside",
+      "description": "Unofficial dcinside extension",
+      "version": 0.2,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/dcinside.js",
+      "api": 0,
+      "icon": "https://nstatic.dcinside.com/dc/m/img/dcinside_icon.png",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "fmkorea",
+      "description": "Unofficial FMKorea extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/fmkorea.js",
+      "api": 0,
+      "domain": "www.fmkorea.com",
+      "icon": "https://www.fmkorea.com/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "geeknews",
+      "description": "Unofficial GeekNews extension with feeds, topics, and comments.",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/geeknews.js",
+      "api": 0,
+      "domain": "news.hada.io",
+      "author": "Synura Team",
+      "icon": "https://news.hada.io/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "inven",
+      "description": "Unofficial Inven extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/inven.js",
+      "api": 0,
+      "domain": "www.inven.co.kr",
+      "icon": "https://www.inven.co.kr/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "mlbpark",
+      "description": "Unofficial MLBPark extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/mlbpark.js",
+      "api": 0,
+      "domain": "mlbpark.donga.com",
+      "icon": "https://mlbpark.donga.com/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "pann",
+      "description": "Unofficial Nate Pann extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/pann.js",
+      "api": 0,
+      "domain": "m.pann.nate.com",
+      "icon": "https://m.pann.nate.com/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "ppomppu",
+      "description": "Unofficial Ppomppu extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/ppomppu.js",
+      "api": 0,
+      "domain": "m.ppomppu.co.kr",
+      "icon": "https://m.ppomppu.co.kr/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "ruliweb",
+      "description": "Unofficial Ruliweb extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/ruliweb.js",
+      "api": 0,
+      "domain": "m.ruliweb.com",
+      "icon": "https://m.ruliweb.com/favicon.ico",
+      "locale": "ko_KR"
+    },
+    {
+      "name": "theqoo",
+      "description": "Unofficial theqoo.net extension",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/tempage/synura/refs/heads/main/extensions/ko_KR/theqoo.js",
+      "api": 0,
+      "domain": "theqoo.net",
+      "icon": "https://theqoo.net/files/attach/xeicon/favicon.ico",
+      "locale": "ko_KR"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "My Synura Extensions",
+  "description": "2CPU 전용 Synura 확장 저장소",
+  "version": 1.0,
+  "extensions": [
+    {
+      "name": "2cpu",
+      "description": "2cpu parser",
+      "version": 0.1,
+      "url": "https://raw.githubusercontent.com/mycol1004/synura/refs/heads/main/2cpu.js",
+      "api": 0,
+      "domain": "www.2cpu.co.kr",
+      "icon": "https://www.2cpu.co.kr/img/favicon.ico",
+      "locale": "ko_KR"
+    }
+  ]
+}
